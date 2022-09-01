@@ -97,17 +97,17 @@ Il cloud Firestone contiene due Collection:
 ## Dettagli
 
 1. Sistemazione problema run in app android. Riconfigurazione con firebase, sisemazione minSdkVersion impostato alla versione 19 e sistemazione file gradle.
-2. [main]() Creazione delle varibili globali *(**homepage**, **library** e **profile**)* che verrano utilizzate per indicare a quale scrren far riferimento.
-3. [screen]():
-    * [library]() aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8).Le categorie verrano create prendendo le risorse salvate nel cloud. Inserimento del metodo *getElement()* che restituisce le categorie presenti nel cloud.
-    * [profile]() sistemazione codice e sistemazione grafica.
-    * [homepage]() sitemazione grafica homepage e aggiunta del buttone trova libro che indirizzerà verso la library.
-    * [setting user]() sistemazione codice e risoluzione del problema del mancato aggiornamento degli "author" del libro. Creazione di una query che all cambiamento dell'username cambierà anche l'autore del proprio libro.
-4. [component]():
-    * [Book]() aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8). Il book verà creato dalle informazione ottenute dal cloud, analizzando queste informazioni otterremo due differenti sezioni d'interazione:
+2. [main](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/main.dart) Creazione delle varibili globali *(**homepage**, **library** e **profile**)* che verrano utilizzate per indicare a quale scrren far riferimento.
+3. [screen](https://github.com/BrachettaMatteo/reading_app/tree/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen):
+    * [Library](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/Library.dart) aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8).Le categorie verrano create prendendo le risorse salvate nel cloud. Inserimento del metodo *getElement()* che restituisce le categorie presenti nel cloud.
+    * [Profile](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/Profile.dart) sistemazione codice e sistemazione grafica.
+    * [Homepage](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/homePage.dart) sitemazione grafica homepage e aggiunta del buttone trova libro che indirizzerà verso la library.
+    * [Setting User](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/settingUser.dart) sistemazione codice e risoluzione del problema del mancato aggiornamento degli "author" del libro. Creazione di una query che all cambiamento dell'username cambierà anche l'autore del proprio libro.
+4. [component](https://github.com/BrachettaMatteo/reading_app/tree/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component):
+    * [Book](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/book.dart) aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8). Il book verà creato dalle informazione ottenute dal cloud, analizzando queste informazioni otterremo due differenti sezioni d'interazione:
         1. Il proprietario del book è l'utente, quindi comparirà solamente l'interazione per visulizzare il book.
         2. L'utente non è il proprietario, quindi comparirà il buttone collabora e il bottone like  (U+2665)  per aggiungerlo ai preferiti, che si troveranno nell'homepage.
-    * [section]() sitemazione codice e creazione delle categorie particolari. Nel dettaglio:
+    * [Section](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/section.dart) sitemazione codice e creazione delle categorie particolari. Nel dettaglio:
         * **SAVED** che consulterà l'array "saved" e restituirà i book salvati, il loro background sarà verde.
         * **MYPAPER** consulterà la collection Books e restituirà i book creati dall'utente.
 
