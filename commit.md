@@ -1,0 +1,115 @@
+# Storico Commit
+
+**Autore: <matteo.brachetta@studenti.unicam.it>**
+
+## Commit iniziale 
+
+**Data:** *16/08/2022*
+
+### Referenze
+
+ * [a20c56ce34ec4ac112b81e477dbe6d59fe15d956](https://github.com/BrachettaMatteo/reading_app/commit/a20c56ce34ec4ac112b81e477dbe6d59fe15d956)
+ * [c4b7f711b5bb62f4de7ab95f9ebc3b656a6d6c00](https://github.com/BrachettaMatteo/reading_app/commit/c4b7f711b5bb62f4de7ab95f9ebc3b656a6d6c00)
+ * [1b93be01d68b17b808d35d652ebd82a08cb8e1ed](https://github.com/BrachettaMatteo/reading_app/commit/1b93be01d68b17b808d35d652ebd82a08cb8e1ed)
+
+### Dettagli
+
+ Con questi tre commit ho inizializzato e strutturato il progetto, ovvero, ho creato la struttura dell'app con FLutter ed ho inserito le prime pagine. Nel dettaglio:
+1.  Divisione del progetto:
+    * Creazione cartelle componenti e screen per dividere il codice. La cartella **Screen** conterà le pagine implementate mentre la cartella **Component** conterrà alcuni degli elementi utili alle pagine.
+2. Creazione [mainPage](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/main.dart): 
+    * verifca se l'utente è autenticato o ospite. Se l'utente è un ospite verrà indirizzato verso il login altrimenti lo introdurrà verso l'homepage.
+    * presenza di selezione theme automatico in base al sistema. I temi sono : *Brightness.light e Brightness.dark*
+    * creazione della BottumBar, utilizzato la [google_nav_bar 5.0.6](https://pub.dev/packages/google_nav_bar)
+
+3. Creazione [Screen](https://github.com/BrachettaMatteo/reading_app/tree/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen):
+    * [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) contenitore di tutti i Book creati dagli utenti e disponibili agli altri utenti.
+    * [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart) home page dell'applicazione conterrà i book prefereiti, creati e la possibilità di creare un nuovo book.
+    * [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart) profilo utente conterrà le principali informazioni con il buttone per le relative modifiche e il buttone per il logout
+    * [Login](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/login.dart) schermata di login per accedere all'applicazione ovvero una semplice pagine con un forma per inserire i dati di acesso.
+    * [Register](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/registrer.dart) schermata per creare un nuovo utente.
+3. Creazione [Component](.https://github.com/BrachettaMatteo/reading_app/tree/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component):
+    * [SEC](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component/SEC.dart) costruisce un contenitore per i books.
+    * [Book](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component/book.dart) costruisce il contenitore per il book esso conterrà autore [author], titolo [title] ed il colore della card del book [color]. 
+    * **section** Contenitore statico che comprente una sezione di due libri. Il princiaple scopo di questo file e creare una sezione per dare il risulatto dell'aspetto.
+4. Aggiunta immagini nel workspace di xcode.
+### Dettagli Flutter
+
+Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occorenza gli screen [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart), [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) e [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart)  che saranno dei "Contenitori". Per gestire una l'autenticazione verrà caricato un nuovo ScaffolId
+
+## Add registration and set code
+
+**Data:** *17/08/2022*
+
+### Referenze
+* [85c379499211f73fef6cda5bed7bf8a2d86555c9](https://github.com/BrachettaMatteo/reading_app/commit/85c379499211f73fef6cda5bed7bf8a2d86555c9)
+
+### Dettagli
+
+Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
+
+1. [Login:](https://github.com/BrachettaMatteo/reading_app/blob/85c379499211f73fef6cda5bed7bf8a2d86555c9/lib/screen/login.dart) Validator per login come prima verifica per i requisiti 'basilari' come @ nell'email  e lunghezza password. Verifiata tramite [firebaseAunth](https://firebase.google.com/products/auth?gclid=CjwKCAjw6raYBhB7EiwABge5KgyoG2lcZF8Z8w-8mKisza_HVY5EtkG1jWHe-rChyuW4ds1AqIYZHhoC3YIQAvD_BwE&gclsrc=aw.ds) per il login e gestione errori.
+2. [Register:](https://github.com/BrachettaMatteo/reading_app/blob/85c379499211f73fef6cda5bed7bf8a2d86555c9/lib/screen/registrer.dart) Validator ed aggiunta della creazione di un nuovo account, sempre utilizzando [firebaseAunth](https://firebase.google.com/products/auth?gclid=CjwKCAjw6raYBhB7EiwABge5KgyoG2lcZF8Z8w-8mKisza_HVY5EtkG1jWHe-rChyuW4ds1AqIYZHhoC3YIQAvD_BwE&gclsrc=aw.ds), 
+3. [google-service.jasno](https://github.com/BrachettaMatteo/reading_app/commit/85c379499211f73fef6cda5bed7bf8a2d86555c9#diff-6e90a675296b4fc8873eba10f2a741ea4f511bf93b7244a005e97bbb97e27b97) Sistemazione package_name. 
+
+
+## Update section information and connect to firestore cloud
+
+**Date:** *18/08/2022*
+
+### Referenze
+
+* [277a19655cb8af8dd5e1e8fc2eadff1cc34766ae](https://github.com/BrachettaMatteo/reading_app/commit/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae)
+
+### Dettagli
+
+1. Aggiunta [Firebase Firestone](https://firebase.google.com/products/firestore) al progetto.
+2. Implementazione "collection" per memorizzare i dati degli utenti. 
+3. [Setting user](https://github.com/BrachettaMatteo/reading_app/blob/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae/lib/screen/settingUser.dart) "pagina" di modifica delle informazioni utente: username, nome e cognome
+4. [Profile](https://github.com/BrachettaMatteo/reading_app/blob/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae/lib/screen/Profile.dart) sistemazione e collegamento a Firebase .
+5. Aggiunta selezione pagina quando viene chiamato il main.
+6. [Register](https://github.com/BrachettaMatteo/reading_app/blob/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae/lib/screen/registrer.dart) sistemazione e ridefinizione controlli per nuovo utente.
+
+### Dettagli Flutter
+
+Sia per la registrazione che la modifica dei dati salvati verrano utilizzato due diversi ScaffolId
+
+### Struttura Cloud Firestone
+Il cloud Firestone contiene due Collection:
+1. **Users**: in cui ogni email memorizzata creerà un documento contenente:
+    * name -> stringa che conterrà il nome dell'utente
+    * surname -> stringa che conterrà il congnome dell'utente
+    * username -> stringa che conterrà l'susername dell'identificativo, verrà utilizzato come autore nei libri. 
+    * saved -> array contente gli id dei libri.
+2. **Books**: in cui verrano memorizzati tutti i libri creati dagli utenti, l'id del book verrà generato automaticamente e formerà un documento del libro. Nel dettaglio ogni libro conterrà:
+    * title -> titolo del libro
+    * author -> autore del libro
+    * category -> categoria del libro
+    * text -> contenuto del libro
+
+## Add cloud firestone and update all
+
+**Data:** 31/08/2022
+
+### Referenze
+* [d34098e7c03bd8dab67729d38945aed76f83564c](https://github.com/BrachettaMatteo/reading_app/commit/d34098e7c03bd8dab67729d38945aed76f83564c)
+
+## Dettagli
+
+1. Sistemazione problema run in app android. Riconfigurazione con firebase, sisemazione minSdkVersion impostato alla versione 19 e sistemazione file gradle.
+2. [main]() Creazione delle varibili globali *(**homepage**, **library** e **profile**)* che verrano utilizzate per indicare a quale scrren far riferimento.
+3. [screen]():
+    * [library]() aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8).Le categorie verrano create prendendo le risorse salvate nel cloud. Inserimento del metodo *getElement()* che restituisce le categorie presenti nel cloud.
+    * [profile]() sistemazione codice e sistemazione grafica.
+    * [homepage]() sitemazione grafica homepage e aggiunta del buttone trova libro che indirizzerà verso la library.
+    * [setting user]() sistemazione codice e risoluzione del problema del mancato aggiornamento degli "author" del libro. Creazione di una query che all cambiamento dell'username cambierà anche l'autore del proprio libro.
+4. [component]():
+    * [Book]() aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8). Il book verà creato dalle informazione ottenute dal cloud, analizzando queste informazioni otterremo due differenti sezioni d'interazione:
+        1. Il proprietario del book è l'utente, quindi comparirà solamente l'interazione per visulizzare il book.
+        2. L'utente non è il proprietario, quindi comparirà il buttone collabora e il bottone like  (U+2665)  per aggiungerlo ai preferiti, che si troveranno nell'homepage.
+    * [section]() sitemazione codice e creazione delle categorie particolari. Nel dettaglio:
+        * **SAVED** che consulterà l'array "saved" e restituirà i book salvati, il loro background sarà verde.
+        * **MYPAPER** consulterà la collection Books e restituirà i book creati dall'utente.
+
+
+
