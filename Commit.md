@@ -18,24 +18,24 @@
 1.  Divisione del progetto:
     * Creazione cartelle componenti e screen per dividere il codice. La cartella **Screen** conterà le pagine implementate mentre la cartella **Component** conterrà alcuni degli elementi utili alle pagine.
 2. Creazione [mainPage](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/main.dart): 
-    * verifca se l'utente è autenticato o ospite. Se l'utente è un ospite verrà indirizzato verso il login altrimenti lo introdurrà verso l'homepage.
+    * verifica se l'utente è autenticato o ospite. Se l'utente è un ospite verrà indirizzato verso il login altrimenti lo introdurrà verso l'homepage.
     * presenza di selezione theme automatico in base al sistema. I temi sono : *Brightness.light e Brightness.dark*
-    * creazione della BottumBar, utilizzato la [google_nav_bar 5.0.6](https://pub.dev/packages/google_nav_bar)
+    * creazione della BottomBar, utilizzato la [google_nav_bar 5.0.6](https://pub.dev/packages/google_nav_bar)
 
 3. Creazione [Screen](https://github.com/BrachettaMatteo/reading_app/tree/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen):
     * [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) contenitore di tutti i Book creati dagli utenti e disponibili agli altri utenti.
-    * [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart) home page dell'applicazione conterrà i book prefereiti, creati e la possibilità di creare un nuovo book.
-    * [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart) profilo utente conterrà le principali informazioni con il buttone per le relative modifiche e il buttone per il logout
-    * [Login](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/login.dart) schermata di login per accedere all'applicazione ovvero una semplice pagine con un forma per inserire i dati di acesso.
+    * [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart) home page dell'applicazione conterrà i book preferiti, creati e la possibilità di creare un nuovo book.
+    * [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart) profilo utente conterrà le principali informazioni con il bottone per le relative modifiche e il bottone per il logout
+    * [Login](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/login.dart) schermata di login per accedere all'applicazione ovvero una semplice pagine con un forma per inserire i dati di accesso.
     * [Register](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/registrer.dart) schermata per creare un nuovo utente.
 3. Creazione [Component](.https://github.com/BrachettaMatteo/reading_app/tree/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component):
     * [SEC](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component/SEC.dart) costruisce un contenitore per i books.
     * [Book](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component/book.dart) costruisce il contenitore per il book esso conterrà autore [author], titolo [title] ed il colore della card del book [color]. 
-    * **section** Contenitore statico che comprente una sezione di due libri. Il princiaple scopo di questo file e creare una sezione per dare il risulatto dell'aspetto.
-4. Aggiunta immagini nel workspace di xcode.
+    * **section** Contenitore statico che comprende una sezione di due libri. Il principale scopo di questo file e creare una sezione per dare il risultato dell'aspetto.
+4. Aggiunta immagini nel workspace di Xcode.
 ### Dettagli Flutter
 
-Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occorenza gli screen [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart), [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) e [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart)  che saranno dei "Contenitori". Per gestire una l'autenticazione verrà caricato un nuovo ScaffolId
+Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occorrenza gli screen [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart), [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) e [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart)  che saranno dei "Contenitori". Per gestire una l'autenticazione verrà caricato un nuovo ScaffolId
 
 ## Add registration and set code
 
@@ -48,7 +48,7 @@ Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occo
 
 Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
 
-1. [Login:](https://github.com/BrachettaMatteo/reading_app/blob/85c379499211f73fef6cda5bed7bf8a2d86555c9/lib/screen/login.dart) Validator per login come prima verifica per i requisiti 'basilari' come @ nell'email  e lunghezza password. Verifiata tramite [firebaseAunth](https://firebase.google.com/products/auth?gclid=CjwKCAjw6raYBhB7EiwABge5KgyoG2lcZF8Z8w-8mKisza_HVY5EtkG1jWHe-rChyuW4ds1AqIYZHhoC3YIQAvD_BwE&gclsrc=aw.ds) per il login e gestione errori.
+1. [Login:](https://github.com/BrachettaMatteo/reading_app/blob/85c379499211f73fef6cda5bed7bf8a2d86555c9/lib/screen/login.dart) Validator per login come prima verifica per i requisiti 'basilari' come @ nell'email  e lunghezza password. Verificata tramite [firebaseAunth](https://firebase.google.com/products/auth?gclid=CjwKCAjw6raYBhB7EiwABge5KgyoG2lcZF8Z8w-8mKisza_HVY5EtkG1jWHe-rChyuW4ds1AqIYZHhoC3YIQAvD_BwE&gclsrc=aw.ds) per il login e gestione errori.
 2. [Register:](https://github.com/BrachettaMatteo/reading_app/blob/85c379499211f73fef6cda5bed7bf8a2d86555c9/lib/screen/registrer.dart) Validator ed aggiunta della creazione di un nuovo account, sempre utilizzando [firebaseAunth](https://firebase.google.com/products/auth?gclid=CjwKCAjw6raYBhB7EiwABge5KgyoG2lcZF8Z8w-8mKisza_HVY5EtkG1jWHe-rChyuW4ds1AqIYZHhoC3YIQAvD_BwE&gclsrc=aw.ds), 
 3. [google-service.jasno](https://github.com/BrachettaMatteo/reading_app/commit/85c379499211f73fef6cda5bed7bf8a2d86555c9#diff-6e90a675296b4fc8873eba10f2a741ea4f511bf93b7244a005e97bbb97e27b97) Sistemazione package_name. 
 
@@ -78,8 +78,8 @@ Sia per la registrazione che la modifica dei dati salvati verrano utilizzato due
 Il cloud Firestone contiene due Collection:
 1. **Users**: in cui ogni email memorizzata creerà un documento contenente:
     * name -> stringa che conterrà il nome dell'utente
-    * surname -> stringa che conterrà il congnome dell'utente
-    * username -> stringa che conterrà l'susername dell'identificativo, verrà utilizzato come autore nei libri. 
+    * surname -> stringa che conterrà il cognome dell'utente
+    * username -> stringa che conterrà l'username dell'identificativo, verrà utilizzato come autore nei libri. 
     * saved -> array contente gli id dei libri.
 2. **Books**: in cui verrano memorizzati tutti i libri creati dagli utenti, l'id del book verrà generato automaticamente e formerà un documento del libro. Nel dettaglio ogni libro conterrà:
     * title -> titolo del libro
@@ -96,20 +96,64 @@ Il cloud Firestone contiene due Collection:
 
 ## Dettagli
 
-1. Sistemazione problema run in app android. Riconfigurazione con firebase, sisemazione minSdkVersion impostato alla versione 19 e sistemazione file gradle.
-2. [main](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/main.dart) Creazione delle varibili globali *(**homepage**, **library** e **profile**)* che verrano utilizzate per indicare a quale scrren far riferimento.
+1. Sistemazione problema run in app Android. Riconfigurazione con firebase, sistemazione minSdkVersion impostato alla versione 19 e sistemazione file gradle.
+2. [main](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/main.dart) Creazione delle variabili globali *(**homepage**, **library** e **profile**)* che verrano utilizzate per indicare a quale screen far riferimento.
 3. [screen](https://github.com/BrachettaMatteo/reading_app/tree/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen):
     * [Library](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/Library.dart) aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8).Le categorie verrano create prendendo le risorse salvate nel cloud. Inserimento del metodo *getElement()* che restituisce le categorie presenti nel cloud.
     * [Profile](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/Profile.dart) sistemazione codice e sistemazione grafica.
-    * [Homepage](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/homePage.dart) sitemazione grafica homepage e aggiunta del buttone trova libro che indirizzerà verso la library.
+    * [Homepage](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/homePage.dart) sistemazione grafica homepage e aggiunta del bottone trova libro che indirizzerà verso la library.
     * [Setting User](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/screen/settingUser.dart) sistemazione codice e risoluzione del problema del mancato aggiornamento degli "author" del libro. Creazione di una query che all cambiamento dell'username cambierà anche l'autore del proprio libro.
 4. [component](https://github.com/BrachettaMatteo/reading_app/tree/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component):
-    * [Book](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/book.dart) aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8). Il book verà creato dalle informazione ottenute dal cloud, analizzando queste informazioni otterremo due differenti sezioni d'interazione:
-        1. Il proprietario del book è l'utente, quindi comparirà solamente l'interazione per visulizzare il book.
-        2. L'utente non è il proprietario, quindi comparirà il buttone collabora e il bottone like  (U+2665)  per aggiungerlo ai preferiti, che si troveranno nell'homepage.
-    * [Section](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/section.dart) sitemazione codice e creazione delle categorie particolari. Nel dettaglio:
+    * [Book](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/book.dart) aggiunto collegamento con [Cloud Firestore](https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiXjsWUmPP5AhVIjGgJHQnICOwYABAAGgJ3Zg&ohost=www.google.com&cid=CAASJeRo44F9dI8-TK_aGTuEM1bCh88qcs5OyW2eNHWdV9iSeMWCgEY&sig=AOD64_3tnqPJkp3akbm7o5_f9eSIkPHBjg&q&adurl&ved=2ahUKEwjfkr2UmPP5AhWh_rsIHbIoBvYQ0Qx6BAgEEAE&nis=8). Il book verrà creato dalle informazione ottenute dal cloud, analizzando queste informazioni otterremo due differenti sezioni d'interazione:
+        1. Il proprietario del book è l'utente, quindi comparirà solamente l'interazione per visualizzare il book.
+        2. L'utente non è il proprietario, quindi comparirà il bottone collabora e il bottone like  (U+2665)  per aggiungerlo ai preferiti, che si troveranno nell'homepage.
+    * [Section](https://github.com/BrachettaMatteo/reading_app/blob/d34098e7c03bd8dab67729d38945aed76f83564c/lib/component/section.dart) sistemazione codice e creazione delle categorie particolari. Nel dettaglio:
         * **SAVED** che consulterà l'array "saved" e restituirà i book salvati, il loro background sarà verde.
         * **MYPAPER** consulterà la collection Books e restituirà i book creati dall'utente.
 
+## Add reader screen and upgrade code
 
+**Data:** 08/09/2022
 
+### Referenze: 
+* [9b51103c74e7c2f3f73beadc45bf40d337ad3269](https://github.com/BrachettaMatteo/reading_app/commit/9b51103c74e7c2f3f73beadc45bf40d337ad3269)
+
+### Dettagli
+
+1. Sistemazione [wiki](https://github.com/BrachettaMatteo/reading_app/wiki).
+2. Sistemazione progetto: rinominazione cartella component in [Widget](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget), creazione sottocartelle screen e creazione cartella [Features](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/features).
+3. [Widget](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget):
+    * creazione delle sottocartelle 
+        * [Book](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget/book)
+
+            * Aggiunta avviso quando viene inserito/eliminato un book tra i preferiti. L'avviso mostrato in basso sarà verde quando il book è stato aggiunto e rosso quando è stato eliminato.
+
+            * Aggiunto bottone per eliminare il libro dalla libreria.
+
+        * [Section](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget/section) cartella contenente tutte le possibili section da applicare al progetto. In questo caso conterrà l'implementazione della [sezione preferiti](https://github.com/BrachettaMatteo/reading_app/blob/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget/section/favorite_section.dart), della [sezione creati](https://github.com/BrachettaMatteo/reading_app/blob/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget/section/my_book_section.dart) ed infine [sezione di default](https://github.com/BrachettaMatteo/reading_app/blob/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget/section/section.dart) che comprende tutto il resto.
+
+4. [Screen](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/screen):
+
+    * Risestimazione cartella. La cartella conterrà sottocartelle nominate in base alle pagine principali, ovvero vengono create le seguenti cartelle: [HomePage](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/screen/homepage), [Library](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/screen/library), [Profile](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/screen/profile) e  [Login](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/screen/login).
+
+    * [new document](https://github.com/BrachettaMatteo/reading_app/blob/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/features/new_book.dart) ovvero la "pagina" che si occupa della creazione di un nuovo documento:
+
+        * Esso comprenderà i campi per inserire il titolo, la categoria e il testo del nuovo book.
+
+        * Aggiunti relativi controlli per il controllo dell'inserimento.
+
+    * [readerBoook](https://github.com/BrachettaMatteo/reading_app/blob/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/features/reading_book.dart) ovvero la pagina che si occuperà di visualizzare il testo:
+
+        * aggiunta di un bottone in basso a destra per gestire le funzione di zoom e un exit aggiuntivo.
+        
+5. Sistemazione nomi file e classi.
+
+6. aggiunta route di destinazione per una maggiore leggibilità.
+
+### Flutter
+
+Aggiunta dipendenza [SpeedDial](https://pub.dev/packages/flutter_speed_dial) per il bottone in basso a destra nella pagina di lettura del libro.
+
+    
+
+     
