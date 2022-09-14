@@ -153,7 +153,3 @@ Il cloud Firestone contiene due Collection:
 ### Flutter
 
 Aggiunta dipendenza [SpeedDial](https://pub.dev/packages/flutter_speed_dial) per il bottone in basso a destra nella pagina di lettura del libro.
-
-    
-
-     
