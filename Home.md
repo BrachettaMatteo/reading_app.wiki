@@ -57,5 +57,3 @@ Come mostrato dal grafico il cloud firebase è composto da due collection:
 # Aspetto
 
 L'applicazione implementa un tema chiaro e sicuro che si sintonizza alla modalità in uso nel device.
-
-<img src="./src/homepage.png" alt="homepage dark"/>
