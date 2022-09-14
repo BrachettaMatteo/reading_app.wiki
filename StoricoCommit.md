@@ -1,18 +1,16 @@
-# Storico Commit
-
 **Autore: <matteo.brachetta@studenti.unicam.it>**
 
-## Commit iniziale 
+# Commit iniziale 
 
 **Data:** *16/08/2022*
 
-### Referenze
+## Referenze
 
  * [a20c56ce34ec4ac112b81e477dbe6d59fe15d956](https://github.com/BrachettaMatteo/reading_app/commit/a20c56ce34ec4ac112b81e477dbe6d59fe15d956)
  * [c4b7f711b5bb62f4de7ab95f9ebc3b656a6d6c00](https://github.com/BrachettaMatteo/reading_app/commit/c4b7f711b5bb62f4de7ab95f9ebc3b656a6d6c00)
  * [1b93be01d68b17b808d35d652ebd82a08cb8e1ed](https://github.com/BrachettaMatteo/reading_app/commit/1b93be01d68b17b808d35d652ebd82a08cb8e1ed)
 
-### Dettagli
+## Dettagli
 
  Con questi tre commit ho inizializzato e strutturato il progetto, ovvero, ho creato la struttura dell'app con FLutter ed ho inserito le prime pagine. Nel dettaglio:
 1.  Divisione del progetto:
@@ -37,14 +35,14 @@
 
 Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occorrenza gli screen [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart), [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) e [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart)  che saranno dei "Contenitori". Per gestire una l'autenticazione verrà caricato un nuovo ScaffolId
 
-## Add registration and set code
+# Add registration and set code
 
 **Data:** *17/08/2022*
 
-### Referenze
+## Referenze
 * [85c379499211f73fef6cda5bed7bf8a2d86555c9](https://github.com/BrachettaMatteo/reading_app/commit/85c379499211f73fef6cda5bed7bf8a2d86555c9)
 
-### Dettagli
+## Dettagli
 
 Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
 
@@ -57,11 +55,11 @@ Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
 
 **Date:** *18/08/2022*
 
-### Referenze
+## Referenze
 
 * [277a19655cb8af8dd5e1e8fc2eadff1cc34766ae](https://github.com/BrachettaMatteo/reading_app/commit/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae)
 
-### Dettagli
+## Dettagli
 
 1. Aggiunta [Firebase Firestone](https://firebase.google.com/products/firestore) al progetto.
 2. Implementazione "collection" per memorizzare i dati degli utenti. 
@@ -70,11 +68,11 @@ Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
 5. Aggiunta selezione pagina quando viene chiamato il main.
 6. [Register](https://github.com/BrachettaMatteo/reading_app/blob/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae/lib/screen/registrer.dart) sistemazione e ridefinizione controlli per nuovo utente.
 
-### Dettagli Flutter
+## Dettagli Flutter
 
 Sia per la registrazione che la modifica dei dati salvati verrano utilizzato due diversi ScaffolId
 
-### Struttura Cloud Firestone
+## Struttura Cloud Firestone
 Il cloud Firestone contiene due Collection:
 1. **Users**: in cui ogni email memorizzata creerà un documento contenente:
     * name -> stringa che conterrà il nome dell'utente
@@ -87,11 +85,11 @@ Il cloud Firestone contiene due Collection:
     * category -> categoria del libro
     * text -> contenuto del libro
 
-## Add cloud firestone and update all
+# Add cloud firestone and update all
 
 **Data:** 31/08/2022
 
-### Referenze
+## Referenze
 * [d34098e7c03bd8dab67729d38945aed76f83564c](https://github.com/BrachettaMatteo/reading_app/commit/d34098e7c03bd8dab67729d38945aed76f83564c)
 
 ## Dettagli
@@ -111,14 +109,14 @@ Il cloud Firestone contiene due Collection:
         * **SAVED** che consulterà l'array "saved" e restituirà i book salvati, il loro background sarà verde.
         * **MYPAPER** consulterà la collection Books e restituirà i book creati dall'utente.
 
-## Add reader screen and upgrade code
+# Add reader screen and upgrade code
 
 **Data:** 08/09/2022
 
-### Referenze: 
+## Referenze: 
 * [9b51103c74e7c2f3f73beadc45bf40d337ad3269](https://github.com/BrachettaMatteo/reading_app/commit/9b51103c74e7c2f3f73beadc45bf40d337ad3269)
 
-### Dettagli
+## Dettagli
 
 1. Sistemazione [wiki](https://github.com/BrachettaMatteo/reading_app/wiki).
 2. Sistemazione progetto: rinominazione cartella component in [Widget](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/widget), creazione sottocartelle screen e creazione cartella [Features](https://github.com/BrachettaMatteo/reading_app/tree/9b51103c74e7c2f3f73beadc45bf40d337ad3269/lib/features).
@@ -150,6 +148,6 @@ Il cloud Firestone contiene due Collection:
 
 6. aggiunta route di destinazione per una maggiore leggibilità.
 
-### Flutter
+## Flutter
 
 Aggiunta dipendenza [SpeedDial](https://pub.dev/packages/flutter_speed_dial) per il bottone in basso a destra nella pagina di lettura del libro.
