@@ -31,7 +31,7 @@
     * [Book](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/component/book.dart) costruisce il contenitore per il book esso conterrà autore [author], titolo [title] ed il colore della card del book [color]. 
     * **section** Contenitore statico che comprende una sezione di due libri. Il principale scopo di questo file e creare una sezione per dare il risultato dell'aspetto.
 4. Aggiunta immagini nel workspace di Xcode.
-### Dettagli Flutter
+### Flutter
 
 Il Progetto implementa contiene uno ScaffolId principale che caricherà all'occorrenza gli screen [Home Page](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/homePage.dart), [Library](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Library.dart) e [Profile](https://github.com/BrachettaMatteo/reading_app/blob/1b93be01d68b17b808d35d652ebd82a08cb8e1ed/lib/screen/Profile.dart)  che saranno dei "Contenitori". Per gestire una l'autenticazione verrà caricato un nuovo ScaffolId
 
@@ -148,6 +148,6 @@ Il cloud Firestone contiene due Collection:
 
 6. aggiunta route di destinazione per una maggiore leggibilità.
 
-## Flutter
+### Flutter
 
 Aggiunta dipendenza [SpeedDial](https://pub.dev/packages/flutter_speed_dial) per il bottone in basso a destra nella pagina di lettura del libro.
