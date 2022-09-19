@@ -4,9 +4,13 @@ L'idea alla base è creare un'applicazione con cui si possa condividere con la c
 
 Il contatto con l'utente avviene tramite una mail, così da far rimanere l'applicazione incentrata sulla consultazione/creazione di Book.
 
+**[Presentazione progetto](https://github.com/BrachettaMatteo/reading_app/blob/main/doc/slide_reading_app.pdf)** 
+
 # Implementazione
 
-Il progetto implementa un pattern Single Page Application. È stata scelto questo pattern così da avere una maggiore efficenza durante l'utilizzo.
+Il progetto è un app ibrida, sviluppato tramite il framework [Flutter](https://flutter.dev), così da risparmiare tempo nella realizzazione grazie alla scrittura di un solo codice. Questo comporta ance ad avere l'applicazione molto simile in tutte e due i sistemi operativi. 
+<img src="https://img.icons8.com/color/48/000000/android-os.png"/>
+<img src="https://img.icons8.com/ios-filled/50/000000/ios-logo.png"/>
 
 ## FrontEnd
 La realizzazione è stata eseguita tramite il framework [Flutter](https://flutter.dev).
@@ -54,6 +58,28 @@ Come mostrato dal grafico il cloud firebase è composto da due collection:
 
  * [Firebase Authentication](https://firebase.google.com/products/auth) gestione dell'autenticazione di utenti. È stato utilizzato questo servizio per avere una maggiore sicurezza nell'autenticazione e la possibilità di implementare, in futuro, login tramite servizi esterni più diffusi come Google, Apple ...
 
+ * [Cloud Storage](https://firebase.google.com/products/storage)per la gestione dell'immagini presenti nell'applicazione.
+
 # Aspetto
 
 L'applicazione implementa un tema chiaro e sicuro che si sintonizza alla modalità in uso nel device.
+
+### main screen
+
+screen principale. E uno scaffolId che in base alla richiesta carica il corrispettivo container così da rendere più fluida l'interazione.
+
+![](https://github.com/BrachettaMatteo/reading_app/blob/main/doc/img/screen/main_screen.png)
+
+
+### service screen
+
+screen di servizio. Ogni screen effettua un verifica dei campi e in seguito aggiorna i dati nel database
+![](https://github.com/BrachettaMatteo/reading_app/blob/main/doc/img/screen/service_screen.png)
+
+### features screen
+
+screen che implementa le principali azione con un book.
+
+![](https://github.com/BrachettaMatteo/reading_app/blob/main/doc/img/screen/feature_screen.png)
+
+<a target="_blank" href="https://icons8.com/icon/"> icon by Icons8</a>
