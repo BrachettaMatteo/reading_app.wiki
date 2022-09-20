@@ -57,7 +57,7 @@ Sistemazione generale del codice e grafica. In questo commit ho aggiunto:
 
 ## Referenze
 
-* [277a19655cb8af8dd5e1e8fc2eadff1cc34766ae](https://github.com/BrachettaMatteo/reading_app/commit/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae)
+ * [277a19655cb8af8dd5e1e8fc2eadff1cc34766ae](https://github.com/BrachettaMatteo/reading_app/commit/277a19655cb8af8dd5e1e8fc2eadff1cc34766ae)
 
 ## Dettagli
 
@@ -90,7 +90,7 @@ Il cloud Firestone contiene due Collection:
 **Data:** 31/08/2022
 
 ## Referenze
-* [d34098e7c03bd8dab67729d38945aed76f83564c](https://github.com/BrachettaMatteo/reading_app/commit/d34098e7c03bd8dab67729d38945aed76f83564c)
+ * [d34098e7c03bd8dab67729d38945aed76f83564c](https://github.com/BrachettaMatteo/reading_app/commit/d34098e7c03bd8dab67729d38945aed76f83564c)
 
 ## Dettagli
 
@@ -114,7 +114,7 @@ Il cloud Firestone contiene due Collection:
 **Data:** 08/09/2022
 
 ## Referenze: 
-* [9b51103c74e7c2f3f73beadc45bf40d337ad3269](https://github.com/BrachettaMatteo/reading_app/commit/9b51103c74e7c2f3f73beadc45bf40d337ad3269)
+ * [9b51103c74e7c2f3f73beadc45bf40d337ad3269](https://github.com/BrachettaMatteo/reading_app/commit/9b51103c74e7c2f3f73beadc45bf40d337ad3269)
 
 ## Dettagli
 
@@ -151,3 +151,63 @@ Il cloud Firestone contiene due Collection:
 ### Flutter
 
 Aggiunta dipendenza [SpeedDial](https://pub.dev/packages/flutter_speed_dial) per il bottone in basso a destra nella pagina di lettura del libro.
+
+# Update and update secure project
+**Data:** 14/09/2022
+
+## Referenze: 
+ * [e7a682baeca91f636f638494674a86663b761f1a](https://github.com/BrachettaMatteo/reading_app/commit/e7a682baeca91f636f638494674a86663b761f1a)
+
+## Dettagli
+
+1. inserimento immagini per android app
+2. aggiunta var currentUser così da rendere più leggibile il codice, infatti basterà consultare il dispalyname dell'account senza dover richiedere l'username al cloud
+3. aggiunta file secure.dart così da non rendere "visibili" le chiavi api di Google
+4. aggiunta sezione activity nel profilo così da mostrare le attività dell'utente come i book creati e i book salvati
+5. aggiunta il rimuovi book dai preferiti
+6. ottimizzazioni varie
+
+# add update book and set README.md
+**Data:** 15/09/2022
+
+## Referenze: 
+ * [0f8df4a329afa43a83276bf507ca2a682dc17c82](https://github.com/BrachettaMatteo/reading_app/commit/0f8df4a329afa43a83276bf507ca2a682dc17c82)
+
+ * [924c53731af2153c4cecde1ac2202eb548b3e245](https://github.com/BrachettaMatteo/reading_app/commit/924c53731af2153c4cecde1ac2202eb548b3e245)
+ * [dc485bc4136f95144581fa56d140a70023486c64](https://github.com/BrachettaMatteo/reading_app/commit/dc485bc4136f95144581fa56d140a70023486c64)
+ * [a8a3c4d90aac6ea33cedf8c0a9b0c1bdd7fed633](https://github.com/BrachettaMatteo/reading_app/commit/a8a3c4d90aac6ea33cedf8c0a9b0c1bdd7fed633)
+
+## Dettagli:
+
+1. aggiornamenti README.md
+2. inserimento [update_book](https://github.com/BrachettaMatteo/reading_app/blob/0f8df4a329afa43a83276bf507ca2a682dc17c82/lib/features/update_book.dart) per gestire l'aggiornamento del book.
+3. aggiunta route update book nel main 
+
+# update and add doc
+**Data:** 18/09/2022
+
+# Referenze
+ * [da26fd14523388ef0ecf667cd4a9c10c9352d652](https://github.com/BrachettaMatteo/reading_app/commit/da26fd14523388ef0ecf667cd4a9c10c9352d652)
+
+# Dettagli
+
+1. aggiunta slide presentazione progetto
+2. **[sistemazione Bug]** in determinate situazioni in modalità chiara scompariva le informazioni di sistema in alto.
+3. sistemazione query login
+
+# Set README and insert image
+
+**Data:** 19/09/2022
+
+# Referenze
+
+ * [939edcd0b66f52a3d016327f87fc722352c6e791](https://github.com/BrachettaMatteo/reading_app/commit/939edcd0b66f52a3d016327f87fc722352c6e791)
+ * [e51930daba6ac3f80587b93dff81cb4cd3cef4c5](https://github.com/BrachettaMatteo/reading_app/commit/e51930daba6ac3f80587b93dff81cb4cd3cef4c5)
+ * [bced496892ea77722802e973fca42df1cc953608](https://github.com/BrachettaMatteo/reading_app/commit/bced496892ea77722802e973fca42df1cc953608)
+ * [5fb21f100276b5e083e212fac9144887a99d230f](https://github.com/BrachettaMatteo/reading_app/commit/5fb21f100276b5e083e212fac9144887a99d230f)
+ * [922a5164eddf1e256bd21a5a53adde9c4ee6d79e](https://github.com/BrachettaMatteo/reading_app/commit/922a5164eddf1e256bd21a5a53adde9c4ee6d79e)
+ * [ebe9f7719aa8c9c8b85fc956f6c0b6e6cec6a937](https://github.com/BrachettaMatteo/reading_app/commit/ebe9f7719aa8c9c8b85fc956f6c0b6e6cec6a937)
+
+## Dettagli
+
+1. Aggiunta immagine per wiki e readMe così da dare in output visivo del risultato finale.
